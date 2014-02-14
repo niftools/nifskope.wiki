@@ -37,7 +37,9 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 
 ### Qt 4.8.x Compiled for Visual Studio 2010<a href="" name="qt-for-vs"/>
 
-1. 
+1. Install the Qt 4.8.3 package listed above.  
+&nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: This assumes the default install location of `C:\Qt\4.8.3`_</sup>  
+2. It is now ready to be added to Qt Creator.  
 
 ### Installing MinGW Compilers<a href="" name="installing-mingw"/>
 
@@ -66,7 +68,26 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 6. Once Qt 4.8.x has been configured as a Build Kit, in Configure Project, deselect Qt 5.2.x and select Qt 4.8.x.
 7. Choose the build paths for Debug/Release.  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: You must choose folder outside the project directory as Qt Creator doesn't like the build path under the project._</sup>
-8. Once done, click "Configure Project".
+8. Once done, click "Configure Project".  
+
+
+### Adding a Qt Version<a href="" name="adding-qt-versions"/>
+
+Under `Options > Build & Run > Qt Versions` click "Add".  
+
+#### For MSVC
+
+1. Navigate to `C:\Qt\4.8.3\bin` and select and confirm `qmake.exe`.  
+&nbsp;&nbsp;&nbsp;&nbsp;<sup>Note: Use your `\bin` path if you installed Qt elsewhere.</sup>
+2. The Qt version should now show up under Manual.  
+See: [Fig. 2][2]  
+
+#### For MinGW
+
+1. Navigate to `C:\Qt\4.8.5\mingw481_32\bin` and select and confirm `qmake.exe`.  
+&nbsp;&nbsp;&nbsp;&nbsp;<sup>Note: Use your `\bin` path if you installed Qt elsewhere.</sup>
+2. The Qt version should now show up under Manual.  
+See: [Fig. 4][]  
 
 
 ### Adding a Qt Creator Build Kit<a href="" name="configure-build-kits"/>
@@ -90,26 +111,7 @@ Click "Add" and configure like so:
 3. Qt version: `Qt 4.8.5 (mingw481_32)` ... If not present, click "Manage" to the right and see [Adding a Qt Version](#adding-qt-versions)  
     See: [Fig. 3][]  
 
-After configuring the build kit correctly, confirm your changes.
-
-
-### Adding a Qt Version<a href="" name="adding-qt-versions"/>
-
-Under `Options > Build & Run > Qt Versions` click "Add".  
-
-#### For MSVC
-
-1. Navigate to `C:\Qt\4.8.3\bin` and select and confirm `qmake.exe`.  
-&nbsp;&nbsp;&nbsp;&nbsp;<sup>Note: Use your `\bin` path if you installed Qt elsewhere.</sup>
-2. The Qt version should now show up under Manual.  
-See: [Fig. 2][2]  
-
-#### For MinGW
-
-1. Navigate to `C:\Qt\4.8.5\mingw481_32\bin` and select and confirm `qmake.exe`.  
-&nbsp;&nbsp;&nbsp;&nbsp;<sup>Note: Use your `\bin` path if you installed Qt elsewhere.</sup>
-2. The Qt version should now show up under Manual.  
-See: [Fig. 4][]  
+After configuring the build kit correctly, confirm your changes.  
 
 ### Common Issues
 
