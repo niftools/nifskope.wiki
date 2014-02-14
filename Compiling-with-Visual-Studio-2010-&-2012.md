@@ -47,8 +47,11 @@ You can also add a [user or system environment variable](http://www.microsoft.co
 
 #### Moc'ing ... "The system cannot find the path specified."
 
-QTDIR is probably not defined.  You can tell if this is already defined by going to the Nifskope project in Visual Studio, `Right Click > Properties`.  Under `C/C++ > Command Line` you can see the entire output for the build.  You should see the full path to Qt includes several times (e.g C:\Qt\4.8.3\...), and if you only see `"\include\QtCore"`, QTDIR is not defined.
+QTDIR is probably not defined.  You can tell if this is already defined by going to the Nifskope project in Visual Studio, `Right Click > Properties`.  Under `C/C++ > Command Line` you can see the entire output for the build.  You should see the full path to Qt includes several times (e.g C:\Qt\4.8.3\...), and if you only see `"\include\QtCore"`, QTDIR is not defined.  ([Fig. 1][1])
 
 #### LNK2038: mismatch detected for '\_MSC\_VER': value '1600' doesn't match value '1700'
 
-You have not set your [Platform Toolset](#platform-toolset) to Visual Studio 2010 (v100).
+You have not set your [Platform Toolset](#platform-toolset) to Visual Studio 2010 (v100).  ([Fig. 2][2])
+
+[1]: http://i.imgur.com/Vr9wyRF.png
+[2]: http://i.imgur.com/G0mas39.png
