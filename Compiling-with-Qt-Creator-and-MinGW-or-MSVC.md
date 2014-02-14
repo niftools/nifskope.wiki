@@ -20,7 +20,8 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 
 1. Download the [Qt Online Installer for Windows](http://qt-project.org/downloads#qt-lib).  
 2. Run the online installer. It will connect to the internet to retrieve the latest list of packages.
-3. Select Qt 5.2.1 for MinGW, and Tools > MinGW 4.8
+3. Select Qt 5.2.1 for MinGW, and Tools > MinGW 4.8.
+4. `[OPTIONAL]` Select Qt 5.2.1 for VS2010 32bit and VS2012 64bit
 
 
 ### Qt 4.8.x Compiled for MinGW<a href="" name="qt-for-mingw"/>
@@ -34,6 +35,9 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 6. Type `qtbinpatcher --nobackup` and hit enter.  
 7. Qt 4.8.5 is now ready to be added to Qt Creator.  
 
+### Qt 4.8.x Compiled for Visual Studio 2010<a href="" name="qt-for-vs"/>
+
+1. 
 
 ### Installing MinGW Compilers<a href="" name="installing-mingw"/>
 
@@ -52,8 +56,7 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 ### Preparing Your Build Environment
 
 1. Run Qt Online Installer. See: [Configuring Qt Online Installer](#configuring-installer)  
-2. Install Qt 4.8.x.  
-&nbsp;&nbsp;&nbsp;&nbsp;~~<sup>_Note: This guide assumes you install Qt at `C:\Qt\4.8.5\mingw481_32` such that `\bin`, `\lib`, etc. are directly under this path_</sup>~~
+2. Install Qt 4.8.x. See: [Qt for MinGW](#qt-for-mingw) & [Qt for VS2010](#qt-for-vs)  
 3. In Qt Creator, open NifSkope.pro in the project directory.  
 4. The Configure Project tab will open in the Projects window.  
 5. Qt 5.2.x will currently be the only Build Kit. See [Adding a Qt Creator Build Kit](#configure-build-kits).  
@@ -66,7 +69,7 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 ### Adding a Qt Creator Build Kit<a href="" name="configure-build-kits"/>
 
 Open `Tools > Options > Build & Run > Kits`.  
-&nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note:You can also click "Manage..." in Configure Projects while hovering on an existing Build Kit._</sup>  
+&nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note:You can also click "Manage Kits" in Configure Projects._</sup>  
 
 #### For MSVC
 Click "Add" and configure like so:  
