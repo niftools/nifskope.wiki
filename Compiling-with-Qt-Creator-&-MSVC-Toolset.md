@@ -3,7 +3,7 @@
 ### Requirements
 
 `REQ` [Qt 4.8.3](http://download.qt-project.org/archive/qt/4.8/4.8.3/qt-win-opensource-4.8.3-vs2010.exe)  
-`REQ` [Qt 5.2.x for Windows (VS 201x, **OpenGL**)](http://qt-project.org/downloads#qt-lib)  
+`REQ` [Qt 5.2.x for Windows (VS 201x, **OpenGL**)](http://qt-project.org/downloads#qt-lib) **NOTE:** Selecting the OpenGL build is important! 
 `REQ` Microsoft Visual Studio 2010   
 `OPT` [Qt Visual Studio Add-in](http://qt-project.org/downloads#qt-other)&nbsp;  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: Only necessary if you would like to use VS as an editor. Install for the version of VS you actually use e.g. VS2012, not the target toolset (v100)._</sup>  
