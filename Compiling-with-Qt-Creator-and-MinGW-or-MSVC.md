@@ -1,5 +1,13 @@
-(WIP)
-(NOTE: Currently testing the online installer which can install both MinGW and MSVC builds at once.  The offline installers prevent you from installing both builds to the same directory.  Therefore I will be fixing this guide up a bit to allow both MSVC and MinGW to be installed on one machine)
+### Preface
+
+This is heavily WIP.  Given the disrepair that Qt 4.x has been left in after its deprecation, the process is rather complicated for MinGW. There are likely older versions of Qt Creator and bundles of precompiled MinGW libraries floating out there, but I really can't search them all down, nor can I test them without risk of breaking my own install.
+
+The guide is structured with the plan that NifSkope will eventually be ported to Qt 5.2.  I will be creating a ticket and a wiki to track the process of porting.
+
+So, with that said, at least install the Qt 5.2.x libraries and the current MinGW compiler, and installing all the 4.8.x stuff may become unnecessary fairly soon.
+
+Barring a port to 5.2.x, I can just compile Qt libraries from scratch with a KNOWN version of MinGW, since pairing precompiled libraries to the MinGW package is nigh impossible.  MinGW support is honestly looking iffy right now.  I get it to compile but get strange libpng errors. 
+
 
 ### Requirements
  
