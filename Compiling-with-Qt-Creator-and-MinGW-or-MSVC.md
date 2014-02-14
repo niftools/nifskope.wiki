@@ -49,11 +49,11 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 
 ### Installing MinGW Compilers<a href="" name="installing-mingw"/>
 
-1. Download [MinGW-Builds-Install](http://sourceforge.net/projects/mingwbuilds/files/mingw-builds-install/).  
+1. Download and Run [MinGW-Builds-Install](http://sourceforge.net/projects/mingwbuilds/files/mingw-builds-install/).  
 2. Select:  
     1. Version: `4.8.1`  
     2. Architecture: `x32`  
-    3. Threads: ~~win32 ????? (Might be posix...)~~ WIP  
+    3. Threads: `posix` (Note: It is very unlikely 'win32' but I am still investigating)  
     4. Exception: `dwarf`  
     5. Build revision: `1`  
     This assumes:  
@@ -95,6 +95,23 @@ See: [Fig. 2][2]
 2. The Qt version should now show up under Manual.  
 See: [Fig. 4][]  
 <hr />
+
+### Adding a Qt Compiler<a href="" name="adding-qt-compilers"/>
+
+#### For MSVC
+
+1. These will all be autodetected and you have nothing to do.  
+
+#### For MinGW
+
+For each version of MinGW you installed:  
+
+1. Under `Options > Build & Run > Compilers` click "Add", or select a similar compiler and click "Clone".
+2. Name it `MinGW {VERSION} {ARCHITECTURE}` using the corresponding values of the MinGW package you installed.  
+    * Include revision, threads, exception values if you have more than one MinGW of the same Version/Architecture.  
+    * Example: `MinGW 4.8.1 32bit` or `MinGW 4.8.1rev1 32bit dwarf`
+3. Browse to and select `%your_install_location%\%package_name%\mingw32\bin\g++.exe`.  
+    * Example: `C:\Program Files (x86)\mingw-builds\x32-4.8.1-win32-dwarf-rev1\mingw32\bin\g++.exe`  
 
 ### Adding a Qt Creator Build Kit<a href="" name="configure-build-kits"/>
 
