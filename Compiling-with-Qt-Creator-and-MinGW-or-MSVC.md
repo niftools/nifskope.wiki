@@ -20,8 +20,9 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 
 1. Download the [Qt Online Installer for Windows](http://qt-project.org/downloads#qt-lib).  
 2. Run the online installer. It will connect to the internet to retrieve the latest list of packages.
-3. Select Qt 5.2.1 > `MinGW 4.8 (32bit)` and Tools > MinGW 4.8.
-4. `OPT` Select Qt 5.2.1 > `msvc2010 32-bit OpenGL` and `msvc2012 64-bit OpenGL`. (This is for future plans)
+3. Select `Qt 5.2.1 > MinGW 4.8 (32bit)`. This is Qt 5.2.1 precompiled for MinGW.
+4. Select `Tools > MinGW 4.8`. This is the MinGW compiler.
+5. `OPT` Select Qt 5.2.1 > `msvc2010 32-bit OpenGL` and `msvc2012 64-bit OpenGL`. (This is for future plans)
 
 
 ### Qt 4.8.x Compiled for MinGW<a href="" name="qt-for-mingw"/>
