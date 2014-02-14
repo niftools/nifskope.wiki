@@ -112,6 +112,7 @@ For each version of MinGW you installed:
     * Example: `MinGW 4.8.1 32bit` or `MinGW 4.8.1rev1 32bit dwarf`
 3. Browse to and select `%your_install_location%\%package_name%\mingw32\bin\g++.exe`.  
     * Example: `C:\Program Files (x86)\mingw-builds\x32-4.8.1-win32-dwarf-rev1\mingw32\bin\g++.exe`  
+<hr />
 
 ### Adding a Qt Creator Build Kit<a href="" name="configure-build-kits"/>
 
