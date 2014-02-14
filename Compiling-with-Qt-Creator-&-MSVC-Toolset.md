@@ -1,4 +1,5 @@
 (WIP)
+(NOTE: Currently testing the online installer which can install both MinGW and MSVC builds at once.  The offline installers prevent you from installing both builds to the same directory.  Therefore I will be fixing this guide up a bit to allow both MSVC and MinGW to be installed on one machine)
 
 ### Requirements
 
