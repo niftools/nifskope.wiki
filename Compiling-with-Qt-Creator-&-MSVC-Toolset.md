@@ -3,7 +3,8 @@
 ### Requirements
 
 `REQ` [Qt 4.8.3](http://download.qt-project.org/archive/qt/4.8/4.8.3/qt-win-opensource-4.8.3-vs2010.exe)  
-`REQ` [Qt 5.2.x for Windows (VS 201x, **OpenGL**)](http://qt-project.org/downloads#qt-lib) **NOTE:** Selecting the OpenGL build is important!  
+`REQ` [Qt 5.2.x for Windows (VS 201x, **OpenGL**)](http://qt-project.org/downloads#qt-lib)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTE:** Selecting the OpenGL build is important!  
 `REQ` Microsoft Visual Studio 2010   
 `OPT` [Qt Visual Studio Add-in](http://qt-project.org/downloads#qt-other)&nbsp;  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: Only necessary if you would like to use VS as an editor. Install for the version of VS you actually use e.g. VS2012, not the target toolset (v100)._</sup>  
@@ -17,7 +18,8 @@
 4. The Configure Project tab will open in the Projects window.  
 5. Qt 5.2.x will currently be the only Build Kit. See [Adding a Qt Creator Build Kit](#configure-build-kits).  
 6. Once Qt 4.8.3 has been configured as a Build Kit, in Configure Project, deselect Qt 5.2.x and select Qt 4.8.3.
-7. Choose the build paths for Debug/Release. Note: You must choose folder outside the project directory as Qt Creator doesn't like the build path under the project.
+7. Choose the build paths for Debug/Release.  
+&nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: You must choose folder outside the project directory as Qt Creator doesn't like the build path under the project._</sup>
 8. Once done, click "Configure Project".
 
 ### Adding a Qt Creator Build Kit<a href="" name="configure-build-kits">
@@ -36,7 +38,7 @@
 1. Under `Options > Build & Run > Qt Versions` click "Add".  
 2. Navigate to `C:\Qt\4.8.3\bin\` and select and confirm `qmake.exe`.  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>Note: Use your `\bin` path if you installed Qt elsewhere.</sup>
-3. The Qt version should now show up under `Manual`.  
+3. The Qt version should now show up under Manual.  
 See: [Fig. 2][2]
 
 ### Common Issues
