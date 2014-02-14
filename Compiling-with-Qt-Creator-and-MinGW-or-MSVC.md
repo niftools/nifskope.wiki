@@ -13,15 +13,15 @@
 `OPT` Microsoft Visual Studio 2010.  
 `OPT` [Qt Visual Studio Add-in](http://qt-project.org/downloads#qt-other)&nbsp;  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: Only necessary if you would like to use VS as an editor. Install for the version of VS you actually use e.g. VS2012, not the target toolset (v100)._</sup>  
-See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-2010-&-2012) for more information.  
+See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-2010-&-2012) if you also wish to be able to compile with VS 2010 or 2012.
 
 
 ### Configuring Qt Online Installer <a href="" name="configuring-installer"/>
 
 1. Download the [Qt Online Installer for Windows](http://qt-project.org/downloads#qt-lib).  
 2. Run the online installer. It will connect to the internet to retrieve the latest list of packages.
-3. Select Qt 5.2.1 for MinGW, and Tools > MinGW 4.8.
-4. `[OPTIONAL]` Select Qt 5.2.1 for VS2010 32bit and VS2012 64bit
+3. Select Qt 5.2.1 > `MinGW 4.8 (32bit)` and Tools > MinGW 4.8.
+4. `OPT` Select Qt 5.2.1 > `msvc2010 32-bit OpenGL` and `msvc2012 64-bit OpenGL`. (This is for future plans)
 
 
 ### Qt 4.8.x Compiled for MinGW<a href="" name="qt-for-mingw"/>
