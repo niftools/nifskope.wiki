@@ -10,10 +10,10 @@
 
 ### Optional VS Support
 `OPT` [Qt 4.8.3 for VS2010](http://download.qt-project.org/archive/qt/4.8/4.8.3/qt-win-opensource-4.8.3-vs2010.exe).  
-`OPT` Microsoft Visual Studio 2010 if planning to use MSVC compiler.  
+`OPT` Microsoft Visual Studio 2010.  
 `OPT` [Qt Visual Studio Add-in](http://qt-project.org/downloads#qt-other)&nbsp;  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: Only necessary if you would like to use VS as an editor. Install for the version of VS you actually use e.g. VS2012, not the target toolset (v100)._</sup>  
-See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-2010-&-2012) for more information. 
+See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-2010-&-2012) for more information.  
 
 
 ### Configuring Qt Online Installer <a href="" name="configuring-installer"/>
@@ -39,11 +39,11 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 
 1. Download [MinGW-Builds-Install](http://sourceforge.net/projects/mingwbuilds/files/mingw-builds-install/).  
 2. Select:  
-    1. Version: 4.8.1  
-    2. Architecture: x32  
-    3. Threads: win32 ????? (Might be posix...)  
-    4. Exception: dwarf  
-    5. Build revision: 1  
+    1. Version: `4.8.1`  
+    2. Architecture: `x32`  
+    3. Threads: ~~win32 ????? (Might be posix...)~~ WIP  
+    4. Exception: `dwarf`  
+    5. Build revision: `1`  
 3. Install this in one of two places:  
     A) The default location (`C:\Program Files (x86)\mingw-builds`)  
     B) The Qt MinGW location (`C:\Qt\Tools`)  
@@ -71,17 +71,17 @@ Open `Tools > Options > Build & Run > Kits`.
 #### For MSVC
 Click "Add" and configure like so:  
 
-1. Name: Qt 4.8.3 MSVC2010 32bit  
-2. Compiler: Microsoft Visual C++ Compiler 10.0 (x86)   
-3. Qt version: Qt 4.8.3 ... If not present, click "Manage" to the right and see [Adding a Qt Version](#adding-qt-versions)  
+1. Name: `Qt 4.8.3 MSVC2010 32bit`  
+2. Compiler: `Microsoft Visual C++ Compiler 10.0 (x86)`   
+3. Qt version: `Qt 4.8.3 (4.8.3)` ... If not present, click "Manage" to the right and see [Adding a Qt Version](#adding-qt-versions)  
     See: [Fig. 1][1]  
 
 #### For MinGW
 Click "Add" and configure like so:  
  
-1. Name: Qt 4.8.5 MinGW 32bit  
-2. Compiler: Microsoft Visual C++ Compiler 10.0 (x86)  
-3. Qt version: Qt 4.8.5 (mingw481_32) ... If not present, click "Manage" to the right and see [Adding a Qt Version](#adding-qt-versions)  
+1. Name: `Qt 4.8.5 MinGW 32bit`  
+2. Compiler: `MinGW 4.8.1 32bit`    
+3. Qt version: `Qt 4.8.5 (mingw481_32)` ... If not present, click "Manage" to the right and see [Adding a Qt Version](#adding-qt-versions)  
     See: [Fig. 3][]  
 
 After configuring the build kit correctly, confirm your changes.
