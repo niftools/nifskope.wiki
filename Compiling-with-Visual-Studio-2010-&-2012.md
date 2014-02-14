@@ -3,7 +3,7 @@
 ### Requirements
 
 `ALL` [Qt 4.8.3](http://download.qt-project.org/archive/qt/4.8/4.8.3/qt-win-opensource-4.8.3-vs2010.exe)    
-`VS 2010` [Qt Visual Studio Add-in **for Qt4**](http://qt-project.org/downloads#qt-other)&nbsp; <sup>~~(**NOTE:** VS 2010 is required to use Qt Designer for Qt4)~~ May not be true</sup>  
+`VS 2010` [Qt Visual Studio Add-in **for Qt4**](http://qt-project.org/downloads#qt-other)&nbsp; <sup>(**NOTE:** VS 2010 is required to use Qt Designer for Qt4)</sup>  
 `VS 2012` [Qt Visual Studio Add-in **for Qt5**](http://qt-project.org/downloads#qt-other)&nbsp; <sup>~~(**NOTE:** Limited to regenerating your `.vcxproj` files from `nifskope.pro`)~~ May not be true</sup>  
 `VS 2012` You must also have VS 2010 installed in order to compile with the VS 2010 platform toolset (v100)
 
