@@ -9,13 +9,13 @@
 
 ### Preparing Your Build Environment
 
-1. Install Qt 4.8.3. 
-    - _Note: This guide assumes you install Qt at `C:\Qt\4.8.3` such that `\bin`, `\lib`, etc. are directly under this path_
+1. Install Qt 4.8.3.  
+&nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: This guide assumes you install Qt at `C:\Qt\4.8.3` such that `\bin`, `\lib`, etc. are directly under this path_</sup>
 2. Install Qt Visual Studio Add-in for your version of Visual Studio.
 3. In Visual Studio, create a new, empty project in your Nifskope folder.
-4. Open nifskope.pro. (See: [Regenerating Your Project Files](#regenerating-your-project-files))
+4. Open NifSkope.pro. (See: [Regenerating Your Project Files](#regenerating-your-project-files))
 5. Define the QTDIR environment variable (See: [Establishing Environment Variables](#establishing-environment-variables))
-6. In your `NifSkope Property Page > General` verify that your `Platform Toolset` is set to `Visual Studio 2010 (v100)` <a href="" name="platform-toolset">
+6. In your `NifSkope Property Page > General` verify that your `Platform Toolset` is set to `Visual Studio 2010 (v100)` ([Fig. 2][2])  
 
 ### Establishing Environment Variables<a href="" name="establishing-environment-variables">
 
@@ -52,7 +52,7 @@ QTDIR is probably not defined.  You can tell if this is already defined by going
 
 #### LNK2038: mismatch detected for '\_MSC\_VER': value '1600' doesn't match value '1700'
 
-You have not set your [Platform Toolset](#platform-toolset) to Visual Studio 2010 (v100).  ([Fig. 2][2])
+You have not set your Platform Toolset ([Fig. 2][2]) to Visual Studio 2010 (v100).  
 
 [VCXPROJ.USER]: https://gist.github.com/jonwd7/8995239
 [1]: http://i.imgur.com/Vr9wyRF.png
