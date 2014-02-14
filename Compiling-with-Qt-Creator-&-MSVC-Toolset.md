@@ -23,7 +23,7 @@
 ### Adding a Qt Creator Build Kit<a href="" name="configure-build-kits">
 
 1. Open `Tools > Options > Build & Run > Kits`.  
-&nbsp;&nbsp;&nbsp;&nbsp;<sup>Note:You can also click "Manage..." in Configure Projects while hovering on an existing Build Kit.</sup>  
+&nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note:You can also click "Manage..." in Configure Projects while hovering on an existing Build Kit._</sup>  
 2. Click "Add" and configure like so:  
     1. Name: Qt 4.8.3 (you can be more specific if you plan to have multiple 4.8.3 builds)  
     2. Compiler: Microsoft Visual C++ Compiler 10.0 (x86)  
