@@ -3,7 +3,7 @@
 
 ### Requirements
 
-`REQ` [Qt 4.8.???]() (Edit in Progress @jonwd7)  
+`REQ` [Qt 4.8.???]() (Edit in Progress -jonwd7)  
 `REQ` [Qt Online Installer for Windows](http://qt-project.org/downloads#qt-lib)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTE:** See: [Configuring Qt Online Installer](#configuring-installer)  
 `OPT` Microsoft Visual Studio 2010 if planning to use MSVC compiler.  
