@@ -3,18 +3,24 @@
 
 ### Requirements
 
-`REQ` [Qt 4.8.3](http://download.qt-project.org/archive/qt/4.8/4.8.3/qt-win-opensource-4.8.3-vs2010.exe)  
-`REQ` [Qt 5.2.x for Windows (VS 201x, **OpenGL**)](http://qt-project.org/downloads#qt-lib)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTE:** Selecting the OpenGL build is important!  
-`REQ` Microsoft Visual Studio 2010   
+`REQ` [Qt 4.8.???]() (Edit in Progress @jonwd7)  
+`REQ` [Qt Online Installer for Windows](http://qt-project.org/downloads#qt-lib)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTE:** See: [Configuring Qt Online Installer](#configuring-installer)  
+`OPT` Microsoft Visual Studio 2010 if planning to use MSVC compiler.  
 `OPT` [Qt Visual Studio Add-in](http://qt-project.org/downloads#qt-other)&nbsp;  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: Only necessary if you would like to use VS as an editor. Install for the version of VS you actually use e.g. VS2012, not the target toolset (v100)._</sup>  
 
+### Configuring Qt Online Installer <a href="" name="configuring-installer"/>
+
+1. Run the online installer. It will connect to the internet to retrieve the latest list of packages.
+2. ...
+
+
 ### Preparing Your Build Environment
 
-1. Install Qt 4.8.3.  
+1. Run Qt Online Installer. See: [Configuring Qt Online Installer](#configuring-installer)  
+2. Install Qt 4.8.3.  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: This guide assumes you install Qt at `C:\Qt\4.8.3` such that `\bin`, `\lib`, etc. are directly under this path_</sup>
-2. Install Qt 5.2.x (which comes with Qt Creator).  
 3. In Qt Creator, open NifSkope.pro in the project directory.  
 4. The Configure Project tab will open in the Projects window.  
 5. Qt 5.2.x will currently be the only Build Kit. See [Adding a Qt Creator Build Kit](#configure-build-kits).  
@@ -23,7 +29,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: You must choose folder outside the project directory as Qt Creator doesn't like the build path under the project._</sup>
 8. Once done, click "Configure Project".
 
-### Adding a Qt Creator Build Kit<a href="" name="configure-build-kits">
+### Adding a Qt Creator Build Kit<a href="" name="configure-build-kits"/>
 
 1. Open `Tools > Options > Build & Run > Kits`.  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note:You can also click "Manage..." in Configure Projects while hovering on an existing Build Kit._</sup>  
@@ -34,7 +40,7 @@
     See: [Fig. 1][1]
 3. After configuring the build kit correctly, confirm your changes.
 
-### Adding a Qt Version<a href="" name="adding-qt-versions">
+### Adding a Qt Version<a href="" name="adding-qt-versions"/>
 
 1. Under `Options > Build & Run > Qt Versions` click "Add".  
 2. Navigate to `C:\Qt\4.8.3\bin\` and select and confirm `qmake.exe`.  
