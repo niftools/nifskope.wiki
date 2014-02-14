@@ -8,13 +8,14 @@
 `REQ` Qt 4.8.x for MinGW.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTE:** See: [Qt 4.8.x Compiled for MinGW](#qt-for-mingw)  
 
-### Optional VS Support
-`OPT` [Qt 4.8.3 for VS2010](http://download.qt-project.org/archive/qt/4.8/4.8.3/qt-win-opensource-4.8.3-vs2010.exe).  
-`OPT` Microsoft Visual Studio 2010.  
+#### For MSVC Toolset Support  
+
+`REQ` [Qt 4.8.3 for VS2010](http://download.qt-project.org/archive/qt/4.8/4.8.3/qt-win-opensource-4.8.3-vs2010.exe).  
+`REQ` Microsoft Visual Studio 2010.  
 `OPT` [Qt Visual Studio Add-in](http://qt-project.org/downloads#qt-other)&nbsp;  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: Only necessary if you would like to use VS as an editor. Install for the version of VS you actually use e.g. VS2012, not the target toolset (v100)._</sup>  
 See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-2010-&-2012) if you also wish to be able to compile with VS 2010 or 2012.
-
+<hr />
 
 ### Configuring Qt Online Installer <a href="" name="configuring-installer"/>
 
@@ -26,6 +27,7 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 6. `OPT` Select Qt 5.2.1 > `msvc2010 32-bit OpenGL` and `msvc2012 64-bit OpenGL`. (This is for future plans)  
 7. Confirm and wait for it to download and install the packages.  
 8. Qt Creator should be accessible from your Start Menu after it completes.  
+<hr />
 
 ### Qt 4.8.x Compiled for MinGW<a href="" name="qt-for-mingw"/>
 
@@ -43,6 +45,7 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 1. Install the Qt 4.8.3 package listed above.  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: This assumes the default install location of `C:\Qt\4.8.3`_</sup>  
 2. It is now ready to be added to Qt Creator.  
+<hr />
 
 ### Installing MinGW Compilers<a href="" name="installing-mingw"/>
 
@@ -59,7 +62,7 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 3. Install this in one of two places:  
     A) The default location (`C:\Program Files (x86)\mingw-builds`)  
     B) The Qt MinGW location (`C:\Qt\Tools`)  
-
+<hr />
 
 ### Preparing Your Build Environment
 
@@ -72,7 +75,7 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
 7. Choose the build paths for Debug/Release.  
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: You must choose folder outside the project directory as Qt Creator doesn't like the build path under the project._</sup>
 8. Once done, click "Configure Project".  
-
+<hr />
 
 ### Adding a Qt Version<a href="" name="adding-qt-versions"/>
 
@@ -91,7 +94,7 @@ See: [Fig. 2][2]
 &nbsp;&nbsp;&nbsp;&nbsp;<sup>Note: Use your `\bin` path if you installed Qt elsewhere.</sup>
 2. The Qt version should now show up under Manual.  
 See: [Fig. 4][]  
-
+<hr />
 
 ### Adding a Qt Creator Build Kit<a href="" name="configure-build-kits"/>
 
@@ -115,7 +118,7 @@ Click "Add" and configure like so:
     See: [Fig. 3][]  
 
 After configuring the build kit correctly, confirm your changes.  
-
+<hr />
 ### Common Issues
 
 WIP Issue: Currently I cannot figure out how to run the program from inside Qt Creator when compiled with MinGW.  It's not getting the DLLs necessary, so the paths are not right. :shrug:  
