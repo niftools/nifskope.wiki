@@ -48,6 +48,9 @@ See: [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-201
     3. Threads: ~~win32 ????? (Might be posix...)~~ WIP  
     4. Exception: `dwarf`  
     5. Build revision: `1`  
+    This assumes:  
+    &nbsp;&nbsp;&nbsp;&nbsp;`x32`-Qt-4.8.5+qtcreator-2.8.0-RC-(gcc-`4.8.1`-`dwarf`-`rev1`).7z.  
+    Note the corresponding parts of the Qt package filename.  
 3. Install this in one of two places:  
     A) The default location (`C:\Program Files (x86)\mingw-builds`)  
     B) The Qt MinGW location (`C:\Qt\Tools`)  
