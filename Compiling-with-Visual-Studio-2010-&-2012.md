@@ -22,7 +22,7 @@
 There are a few ways to define QTDIR.
 
 #### Editing .user Files
-You can add QTDIR to your NifSkope.vcxproj.user file. Open it up as text, and add `<QTDIR>C:\Qt\4.8.3</QTDIR>` directly inside each <PropertyGroup />. Replace the path with your Qt path.  Example:
+You can add QTDIR to your NifSkope.vcxproj.user file. Open it up as text, and add `<QTDIR>C:\Qt\4.8.3</QTDIR>` directly inside each <PropertyGroup />. Replace the path with your Qt path.  
 ```xml
 ...
     <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
@@ -31,12 +31,13 @@ You can add QTDIR to your NifSkope.vcxproj.user file. Open it up as text, and ad
     </PropertyGroup>
 ...
 ```
+([Full Example][VCXPROJ.USER])
 #### Creating a System Environment Variable
 You can also add a [user or system environment variable](http://www.microsoft.com/resources/documentation/windows/xp/all/proddocs/en-us/sysdm_advancd_environmnt_addchange_variable.mspx?mfr=true) in Windows. 
 
 ### Regenerating Your Project Files<a href="" name="regenerating-your-project-files">
 
-1. Make your edits to `nifskope.pro`.
+1. Make your edits to `NifSkope.pro`.
 2. Save and unload the project if it is open.
 3. In the menu bar navigate to `Qt4` (or `Qt5`) > `Open Qt Project File (.pro) ...`
 4. Prompt "Yes" when it asks if you want to regenerate the project files.
@@ -53,5 +54,6 @@ QTDIR is probably not defined.  You can tell if this is already defined by going
 
 You have not set your [Platform Toolset](#platform-toolset) to Visual Studio 2010 (v100).  ([Fig. 2][2])
 
+[VCXPROJ.USER]: https://gist.github.com/jonwd7/8995239
 [1]: http://i.imgur.com/Vr9wyRF.png
 [2]: http://i.imgur.com/G0mas39.png
