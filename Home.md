@@ -2,10 +2,18 @@
 * [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-2010-&-2012)
 * [Compiling with Qt Creator and MinGW or MSVC](Compiling-with-Qt-Creator-and-MinGW-or-MSVC)
 
-#### <u>**Roadmap**</u>
+#### <u>**Building Qt Statically**</u>
 
-* 
+* Build Qt with PowerShell  
+
+<!---
+* See also: http://qt-project.org/wiki/How-to-build-a-static-Qt-for-Windows-MinGW
+-->
 
 #### <u>**Porting to Qt 5**</u>
 
-* 
+* See [Issue #28](../issues/28)  
+
+#### <u>**Roadmap**</u>
+
+*   
