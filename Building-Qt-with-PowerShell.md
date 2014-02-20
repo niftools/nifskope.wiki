@@ -52,7 +52,9 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 -->  
 #### Building Qt
 
-- Run the script.  
+- Run the script.
+    - You do not need to pass in any arguments if using VS2012.
+    - See: [Setting up PowerShell](#wiki-Setting-up-PowerShell)
 - It will download the source package (5.2.1).  
 - It will extract the source package to `C:\Qt\src`.
 - For MSVC, it will import your environment using the VS Command Prompt BAT file.  For MinGW it will find your install of MinGW and modify the environment paths.  
