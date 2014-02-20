@@ -9,6 +9,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 #### Prerequisites
 
 - PowerShell 3.0+ ([3.0](http://www.microsoft.com/en-us/download/details.aspx?id=34595), [4.0](http://www.microsoft.com/en-us/download/details.aspx?id=40855))  
+- [PowerShell Community Extensions](https://pscx.codeplex.com/releases)
 - [7Zip](http://www.7-zip.org/)  
 
 ##### For MinGW
