@@ -42,7 +42,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 
 - Run the script.  
 - It will download the source package (5.2.1).  
-- It will extract the source package to `C:\Qt\Static\src`.
+- It will extract the source package to `C:\Qt\src`.
 - For MSVC, it will import your environment using the VS Command Prompt BAT file.  For MinGW it will find your install of MinGW and modify the environment paths.  
 - It will configure Qt, for example:  
      ``` cmd /c "configure.bat -static -debug-and-release -platform win32-g++ -prefix $QtDir `
