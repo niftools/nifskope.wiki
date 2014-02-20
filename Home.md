@@ -4,7 +4,7 @@
 
 #### <u>**Building Qt Statically**</u>
 
-* Build Qt with PowerShell  
+* [Building Qt with PowerShell](Building-Qt-with-PowerShell)  
 
 <!---
 * See also: http://qt-project.org/wiki/How-to-build-a-static-Qt-for-Windows-MinGW
