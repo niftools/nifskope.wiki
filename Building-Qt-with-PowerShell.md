@@ -9,8 +9,11 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 #### Prerequisites
 
 - PowerShell 3.0+ ([3.0](http://www.microsoft.com/en-us/download/details.aspx?id=34595), [4.0](http://www.microsoft.com/en-us/download/details.aspx?id=40855))  
-- [PowerShell Community Extensions](https://pscx.codeplex.com/releases)
 - [7Zip](http://www.7-zip.org/)  
+
+<!---  
+ [PowerShell Community Extensions](https://pscx.codeplex.com/releases)  
+-->  
 
 ##### For MinGW
 
@@ -22,11 +25,19 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 ##### For MSVC
 
 - MSVC-build-Qt-Static.ps1 (PowerShell script) _[Link forthcoming]_  
-- [jom](http://qt-project.org/wiki/jom)  
-    - Note: This comes with Qt Creator in `{QTDIR}\Tools\QtCreator\bin` but a standalone jom should be installed at `{QTDIR}\Tools\jom`  
 - MSVC 2012 or MSVC 2010  
 
+#### Setting up PowerShell
 
+- Install PowerShell 3.0 or 4.0  
+- Run PowerShell as Administrator
+- Enter:  
+    > Set-ExecutionPolicy RemoteSigned  
+... and hit Return.
+
+<!--- 
+- Install PowerShell Community Extensions 
+-->  
 #### Building Qt
 
 - Run the script.  
