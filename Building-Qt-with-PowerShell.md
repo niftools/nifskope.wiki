@@ -24,7 +24,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 
 ##### For MSVC
 
-- MSVC-build-Qt-Static.ps1 (PowerShell script) _[Link forthcoming]_  
+- [MSVC-build-Qt-Static.ps1](https://gist.github.com/jonwd7/9124181/download) (PowerShell script)
 - MSVC 2012 or MSVC 2010  
 - Script arguments
 ```
@@ -37,7 +37,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 -MSVCVer     (Default: win32-msvc2012)
 ```
    - If using MSVC2010, pass in `-MSVCVer win32-msvc2010`
-   - To change number of jobs for CPU, pass in `-NumJobs 8` (where 8 is your # of CPU cores)
+   - To change number of jobs for CPU, pass in e.g. `-NumJobs 8` (or your # of CPU cores)
 
 #### Setting up PowerShell
 
