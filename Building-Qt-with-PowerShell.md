@@ -74,8 +74,8 @@ After it builds you can add the version manually inside Qt Creator at Tools > Bu
 
 If you are finished with compiling Qt, you can:
 
-A) Delete the folder located under `C:\Qt\src` and leave the .7z archive alone. 
-B) Alternatively, run `jom clean` or `mingw32-make clean` but these appear ***very unreliable*** and can actually destroy the integrity of the build folder.  They also don't appear to do a good job of actually cleaning up.
+A) Delete the folder located under `C:\Qt\src` and leave the .7z archive alone.  
+B) Alternatively, run `jom clean` or `mingw32-make clean` but these appear ***very unreliable*** and can actually destroy the integrity of the build folder.  They also don't appear to do a good job of actually cleaning up.  
 
 With that said, option A is recommended. If you leave the .7z archive in the Qt src directory, the script will immediately extract it and will not try to download it again.
 
