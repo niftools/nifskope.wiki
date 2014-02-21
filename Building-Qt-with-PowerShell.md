@@ -1,7 +1,7 @@
-[WIP]
-_[Don't get rid of the directory in source.  Apparently as of now it doesn't install Qt correctly at all. Delete it and it will no longer link...  I'm looking into it but I'm fed up to say the least.]_
+[WIP]  
+_[Don't get rid of the directory in `Qt\src`.  Apparently as of now `jom install` doesn't install Qt correctly at all. Delete the src folder and it will no longer link...  I'm looking into it but I'm fed up to say the least.]_
 
-[Update: Apparently not all the locations to the build folder are getting patched during the install, and not even Qtbinpatcher.exe (a utility) fixes this.  I had to manually search and replace the .prl files, despite also using a qt.conf file to define the paths. ]
+_[Update: Apparently not all the locations to the build folder are getting patched during the install, and not even Qtbinpatcher.exe (a utility) fixes this.  I had to manually search and replace the .prl files, despite also using a qt.conf file to define the paths. ]_
 
 #### Preface
 
