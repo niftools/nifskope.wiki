@@ -1,7 +1,4 @@
-[WIP]  
-_[Don't get rid of the directory in `Qt\src`.  Apparently as of now `jom install` doesn't install Qt correctly at all. Delete the src folder and it will no longer link...  I'm looking into it but I'm fed up to say the least.]_
-
-_[Update: Apparently not all the locations to the build folder are getting patched during the install, and not even Qtbinpatcher.exe (a utility) fixes this.  I had to manually search and replace the .prl files, despite also using a qt.conf file to define the paths. ]_
+[WIP]
 
 #### Preface
 
@@ -27,7 +24,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 
 ##### For MSVC
 
-- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/8006b72ea5823caae825d2c89a562fd13f30f5f2/MSVC-build-qt-static.ps1) (PowerShell script)
+- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/d0ae78553a5fa661ab276ce6529f7ddd6a23b698/MSVC-build-qt-static.ps1) (PowerShell script)
 - MSVC 2012 or MSVC 2010  
 - `OPTIONAL` Script arguments
 ```
@@ -67,12 +64,18 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
         -opensource -confirm-license `
         -make libs -nomake tools -nomake examples -nomake tests"
     ```  
+
 - It will compile Qt with N jobs where N = # of CPU threads. This will take anywhere from 1 hour to several hours.  
 - It will install Qt to `C:\Qt\Static\{VERSION}\{PLATFORM}`.  
+- After installing it will:  
+    - Patch `CONFIG += static` into the platform's qmake.conf  
+    - Patch the .prl files to point to the install directory  
+    - Create a qt.conf file in QTDIR\bin which defines the install location  
 
 After it builds you can add the version manually inside Qt Creator at Tools > Build & Run > Qt Versions
 
 
+[Ignore Cleaning for now]
 #### Cleaning Qt Build Directory
 
 ~~If you are finished with compiling Qt or are building multiple versions, you can:~~
