@@ -24,19 +24,19 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 
 ##### For MSVC
 
-- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/9f5e7f8f36e49a005b889e015edb0e6bfe956e72/MSVC-build-qt-static.ps1) (PowerShell script)
+- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/8006b72ea5823caae825d2c89a562fd13f30f5f2/MSVC-build-qt-static.ps1) (PowerShell script)
 - MSVC 2012 or MSVC 2010  
 - `OPTIONAL` Script arguments
 ```
     -QtSrcUrl    (Default: "http://download.qt-project.org/official_releases/qt/5.2/5.2.1/single/qt-everywhere-opensource-src-5.2.1.7z")
+    -QtVersion   (Default: "5.2.1")
     -QtRoot      (Default: "C:\Qt")
     -QtStaticDir (Default: "$QtRoot\Static")
-    -QtVersion   (Default: "5.2.1")
     -QtToolsDir  (Default: "$QtRoot\Tools")
     -NumJobs     (Default: 12)
-    -MSVCVer     (Default: win32-msvc2012)
+    -MSVC        (Default: win32-msvc2012)
 ```
-   - If using MSVC2010, pass in `-MSVCVer win32-msvc2010`
+   - If using MSVC2010, pass in `-MSVC win32-msvc2010`
    - To change number of jobs for CPU, pass in e.g. `-NumJobs 8` (or your # of CPU cores)
 
 #### Setting up PowerShell
