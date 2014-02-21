@@ -72,7 +72,7 @@ After it builds you can add the version manually inside Qt Creator at Tools > Bu
 
 #### Cleaning Qt Build Directory
 
-If you are finished with compiling Qt, you can:
+If you are finished with compiling Qt or are building multiple versions, you can:
 
 A) Delete the folder located under `C:\Qt\src` and leave the .7z archive alone.  
 B) Alternatively, run `jom clean` or `mingw32-make clean` but these appear ***very unreliable*** and can actually destroy the integrity of the build folder.  They also don't appear to do a good job of actually cleaning up.  
