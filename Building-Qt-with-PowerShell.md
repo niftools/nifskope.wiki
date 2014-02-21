@@ -1,4 +1,7 @@
 [WIP]
+_[Don't get rid of the directory in source.  Apparently as of now it doesn't install Qt correctly at all. Delete it and it will no longer link...  I'm looking into it but I'm fed up to say the least.]_
+
+[Update: Apparently not all the locations to the build folder are getting patched during the install, and not even Qtbinpatcher.exe (a utility) fixes this.  I had to manually search and replace the .prl files, despite also using a qt.conf file to define the paths. ]
 
 #### Preface
 
@@ -78,8 +81,6 @@ After it builds you can add the version manually inside Qt Creator at Tools > Bu
 ~~B) Alternatively, run `jom clean` or `mingw32-make clean` but these appear ***very unreliable*** and can actually destroy the integrity of the build folder.  They also don't appear to do a good job of actually cleaning up.~~  
 
 ~~With that said, option A is recommended. If you leave the .7z archive in the Qt src directory, the script will immediately extract it and will not try to download it again.~~
-
-_[Don't get rid of the directory in source.  Apparently as of now it doesn't install Qt correctly at all. Delete it and it will no longer link...  I'm looking into it but I'm fed up to say the least.]_
 
 ----
 See also: http://qt-project.org/wiki/How-to-build-a-static-Qt-for-Windows-MinGW
