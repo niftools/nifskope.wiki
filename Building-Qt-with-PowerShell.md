@@ -24,7 +24,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 
 ##### For MSVC
 
-- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/ca67bfd1922491280400e02c1135bc4c0afbe884/MSVC-build-qt-static.ps1) (PowerShell script)
+- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/a0ad5e6f424617157e7aa4fa380fdb2ce49965dd/MSVC-build-qt-static.ps1) (PowerShell script)
 - MSVC 2012 or MSVC 2010  
 - `OPTIONAL` Script arguments
 ```
