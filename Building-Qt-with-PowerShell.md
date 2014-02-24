@@ -1,6 +1,6 @@
 [WIP]
 
-[2/24/2014 - As of now the option to build with `-Arch amd64` does not create a complete build and I am not sure of the cause.  The modules that get built are minimal (just the core) and the entire install is barebones. There is an "Error 2" during the make process, and it has something to do with missing build targets. ]
+[2/24/2014 - As of now the option to build with `-Arch amd64` does not create a complete build and I am not sure of the cause.  The modules that get built are minimal (just the core) and the entire install is barebones. There is an "Error 2" during the make process, and it has something to do with missing build targets.  This could be down to dependencies that I don't have, but the errors aren't too informative. ]
 
 #### Preface
 
