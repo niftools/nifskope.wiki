@@ -1,5 +1,7 @@
 [WIP]
 
+[2/24/2014 - As of now the option to build with `-Arch amd64` does not create a complete build and I am not sure of the cause.  The modules that get built are minimal (just the core) and the entire install is barebones. There is an "Error 2" during the make process, and it has something to do with missing build targets. ]
+
 #### Preface
 
 This will guide you through using a PowerShell script to automatically download and compile Qt statically for you. There will be one script for MinGW and one for MSVC.  
