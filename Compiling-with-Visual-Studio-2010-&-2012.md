@@ -7,6 +7,21 @@
 `VS 2012` [Qt Visual Studio Add-in **for Qt5**](http://qt-project.org/downloads#qt-other)&nbsp; <sup>~~(**NOTE:** Limited to regenerating your `.vcxproj` files from `nifskope.pro`)~~ May not be true</sup>  
 `VS 2012` You must also have VS 2010 installed in order to compile with the VS 2010 platform toolset (v100)
 
+### Modifying NifSkope.pro
+
+1. You will need to find and modify the following lines:  
+
+```
+    DEFINES += NIFSKOPE_VERSION=\\\"$$cat(VERSION)\\\"
+    DEFINES += NIFSKOPE_REVISION=\\\"$$GIT_HEAD\\\"
+```
+to 
+```
+    DEFINES += NIFSKOPE_VERSION=\"$$cat(VERSION)\"
+    DEFINES += NIFSKOPE_REVISION=\"$$GIT_HEAD\"
+```
+... otherwise these macros will break the compilation and you will receive errors surrounding these macros in `col.cpp`, `nifskope.cpp`, and `about_dialog.cpp`. 
+
 ### Preparing Your Build Environment
 
 1. Install Qt 4.8.3.  
