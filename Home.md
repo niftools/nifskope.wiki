@@ -4,6 +4,7 @@
 
 ### Changelog
 
+* [Commit Log](https://github.com/niftools/nifskope/commits/develop)
 * [Changelog (Legacy)](Changelog-(Legacy))
 
 ### Development
