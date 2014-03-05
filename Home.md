@@ -1,6 +1,10 @@
 ### Roadmap
 
-*  
+* [Roadmap](Roadmap)
+
+### Changelog
+
+* [Changelog (Legacy)](Changelog)
 
 ### Development
 
