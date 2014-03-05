@@ -1,3 +1,5 @@
+NIF is a popular file format used by 3D games such as Morrowind, Oblivion, Skyrim, Fallout 3, Fallout: New Vegas, Civilization IV, and many more. NifSkope enables you to read and write files that are compatible with these games using an interactive editor.
+
 ### Download
 
 You can download the latest official release from [Sourceforge](https://sourceforge.net/projects/niftools/files/nifskope/).
