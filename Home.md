@@ -1,3 +1,9 @@
+### Roadmap
+
+*  
+
+### Development
+
 #### <u>**Compiling NifSkope**</u>
 * [Compiling with Visual Studio 2010 & 2012](Compiling-with-Visual-Studio-2010-&-2012)
 * [Compiling with Qt Creator and MinGW or MSVC](Compiling-with-Qt-Creator-and-MinGW-or-MSVC)
@@ -13,7 +19,3 @@
 #### <u>**Porting to Qt 5**</u>
 
 * See [Issue #28](../issues/28)  
-
-#### <u>**Roadmap**</u>
-
-*   
