@@ -1,11 +1,19 @@
-### Roadmap
+### Download
 
-* [Roadmap](Roadmap)
+You can download the latest official release from [Sourceforge](https://sourceforge.net/projects/niftools/files/nifskope/).
+
+### Forum
+
+Visit our forum at [NifTools.org](http://niftools.sourceforge.net/forum). To receive support for NifSkope please use the [NifSkope Help subforum](http://niftools.sourceforge.net/forum/viewforum.php?f=24).
 
 ### Changelog
 
 * [Commit Log](https://github.com/niftools/nifskope/commits/develop)
 * [Changelog (Legacy)](Changelog-(Legacy))
+
+### Roadmap
+
+* [Roadmap](Roadmap)
 
 ### Development
 
