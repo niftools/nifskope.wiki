@@ -4,7 +4,7 @@
 
 ### Changelog
 
-* [Changelog (Legacy)](Changelog)
+* [Changelog (Legacy)](Changelog-(Legacy))
 
 ### Development
 
