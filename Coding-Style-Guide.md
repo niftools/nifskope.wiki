@@ -1,1 +1,179 @@
-[wip]
+_[WIP]_
+
+### Indents
+
+#### Braces/Brackets
+
+For: `if`, `for`, `while`, `do`, `switch`...  place the opening bracket on the same line as the statement, and place any continuation statements (`else`, `else if`, `while` in the case of `do`) on the same line as the closing bracket.
+
+```C++
+// Prefer							//	// NOT
+if ( x ) {							//	if ( x )
+	statement;						//	{
+} else if ( x ) {					//		statement;
+	statement;						//	}
+} else {							//	else if ( x )
+	statement;						//	{
+}									//		statement;
+									//	}
+// Avoid 							//	else
+if ( x )							//	{
+	statement;						//		statement;
+else if ( x )						//	}
+	statement;
+else
+	statement;
+
+// Do NOT mix brackets
+if ( x ) {
+	statement;
+} else
+	statement;
+
+```
+
+If you do use braceless, do NOT nest comments or bracketed blocks under them.
+```C++
+// BAD
+if ( x )
+	for (;;) {
+		statement;
+		break;
+	}
+
+// BAD
+if ( x )
+	// Some comments
+	statement;
+else
+	// Some other comments
+	statement;
+```
+
+Please consider the evils of braceless before using them:
+```C++
+// EVIL
+if ( x )
+	if ( y )
+		statement;
+else
+	// If not y... not "if not x"
+	statement;
+
+// EVIL
+if ( x )
+	// statement; // Commented out intended statement
+
+// "if x" falls through to next statement:
+nextStatement;
+
+// EVIL
+if ( x )
+#ifdef WIN32
+	statement;      // One could insert something, not noticing
+#else
+	otherStatement; // ...or take out the #else not realizing the implications
+#endif
+```
+
+As with `else` and `else if`, for `do` place the `while` statement on the same line as the closing bracket:
+
+```C++
+// Good
+do {
+	statement;
+} while ( false );
+```
+
+For `switch`, do not indent the cases.  Indent the scope brackets and the case body.  Do not leave `break` dangling from a scope bracket... Give it a newline.
+```C++
+switch ( x ) {
+case 1:
+	{
+		// Indent Scope Brackets
+		statement;
+	}
+	break;
+case 2:
+	// Scopeless
+	statement;
+case 3:
+default:
+	break;
+}
+
+```
+
+For functions, methods, `struct`, `union`, `class` do not use the above bracket format.  Give a new line for each bracket:
+
+```C++
+
+void doFoo()
+{
+	statement;
+}
+
+class Foo
+{
+public:
+	Foo();
+	~Foo();
+
+protected:
+	struct MyStruct
+	{
+		int x;
+		int y;
+	};
+
+private:
+	void bar();
+};
+
+void Foo::bar()
+{
+	statement;
+}
+
+```
+
+#### Exceptions
+
+Multi-line if conditionals should have their opening bracket on a new line.
+
+```C++
+// BAD
+if ( !something && somethingElse == 0
+	&& ( eitherThis || orThat ) ) {
+	statement;
+}
+
+// GOOD
+if ( !something && somethingElse == 0
+	&& ( eitherThis || orThat ) )
+{
+	statement;
+}
+```
+
+Single-line braceless if statements can be OK in some circumstances (i.e. readability), but _NEVER_ for return statements, and _NEVER_ for if/else chains.
+
+```C++
+
+// OK
+if ( kbd[ Qt::Key_Up ] )	doUp();
+if ( kbd[ Qt::Key_Down ] )	doDn();
+if ( kbd[ Qt::Key_Left ] )	doLt();
+if ( kbd[ Qt::Key_Right ] )	doRt();
+
+// NOT OK
+if ( true ) return;
+
+// NOT OK
+if ( true ) return;
+else doSomethingElse();
+
+
+```
+
+### Whitespace
