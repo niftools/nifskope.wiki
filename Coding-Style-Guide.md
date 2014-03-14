@@ -177,3 +177,9 @@ else doSomethingElse();
 ```
 
 ### Whitespace
+
+#### Spaces
+
+#### Newlines
+
+#### Alignment
