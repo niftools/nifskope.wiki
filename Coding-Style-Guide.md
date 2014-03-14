@@ -180,6 +180,33 @@ else doSomethingElse();
 
 #### Spaces
 
+There should be spaces around all of the following without exception:
+
+- Assignment ` = `
+- Arithmetic ` +, -, *, /, % `
+- Compound assignment ` +=, -=, *=, /=, %=, >>=, <<=, &=, ^=, |= `
+- Comparison ` ==, !=, >, <, >=, <= `
+- Logical OR `||`
+- Logical AND `&&`
+- Bitwise ` &, |, ^, <<, >> ` (minus Bitwise NOT)
+- Ternary conditional `?` `:`
+
+There should never be spaces around the following:
+
+- Scope resolution ` :: `
+- Logical NOT `!`
+- Bitwise NOT `~`
+- Increment `++`
+- Decrement `--`
+- Type cast `(type)`
+- Array subscript `a[b]`
+- Dereference `*a` _`(object pointed to by a)`_
+- Address-of `&a` _`(address of a)`_
+- Element by pointer `a->b` _`(member b of object pointed to by a)`_
+- Element by reference `a.b` _`(member b of object a)`_
+
+Consider them "spaceless" in that they don't contribute to padding, nor do they collapse padding (e.g. when against the list of operators that _should_ have padding)
+
 #### Newlines
 
 #### Alignment
