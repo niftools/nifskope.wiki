@@ -182,13 +182,13 @@ else doSomethingElse();
 
 There should be spaces around all of the following without exception:
 
-- Assignment ` = `
-- Arithmetic ` +, -, *, /, % `
-- Compound assignment ` +=, -=, *=, /=, %=, >>=, <<=, &=, ^=, |= `
-- Comparison ` ==, !=, >, <, >=, <= `
+- Assignment `=`
+- Arithmetic `+``-``*``/``%`
+- Compound assignment `+=``-=``*=``/=``%=``>>=``<<=``&=``^=``|=`
+- Comparison `==``!=``>``<``>=``<=`
 - Logical OR `||`
 - Logical AND `&&`
-- Bitwise ` &, |, ^, <<, >> ` (minus Bitwise NOT)
+- Bitwise `&``|``^``<<``>>` (minus Bitwise NOT)
 - Ternary conditional `?` `:`
 
 There should never be spaces around the following:
