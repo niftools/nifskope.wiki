@@ -69,7 +69,7 @@ void Foo::bar()
 See [Data Structure Specifics](#data-structure-specifics) for more information
 
 
-##### Control Flow Specifics
+#### Control Flow Specifics
 
 If you do use braceless, do NOT nest comments or bracketed blocks under them.
 ```C++
@@ -141,7 +141,7 @@ default:
 }
 ```
 
-##### Data Structure Specifics
+#### Data Structure Specifics
 
 Give empty bodies their own newlines for each bracket.  For constructor initializers, keep the parent class on the same line as the definition, and any other members on the next line, indented 4 spaces.  If the parent classes are too long put them all on the next line, starting with the colon `:`.  If both declared and defined in the header file, a single line is fine, but don't define implementation in the header!
 
@@ -189,6 +189,8 @@ protected:
 
 #### Exceptions
 
+##### Control Flow
+
 Multi-line if conditionals (_et al._) should have their opening bracket on a new line.
 
 ```C++
@@ -226,6 +228,10 @@ else doSomethingElse();						return;
 										else
 											doSomethingElse();
 ```
+
+##### Data Structure
+
+
 
 ### Whitespace
 
