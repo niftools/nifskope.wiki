@@ -1,3 +1,5 @@
+_[WIP]_
+
 ## Indents
 
 ### Braces/Brackets
@@ -265,5 +267,11 @@ There should never be spaces around the following:
 Consider them "spaceless" in that they don't contribute to padding, nor do they collapse padding (e.g. when against the list of operators that _should_ have padding)
 
 #### Newlines
+
+Attempt to give a blank new line above the following:
+
+- `if`, `for`, `do`, `while`, `switch` statements
+- `return` statements
+
 
 #### Alignment
