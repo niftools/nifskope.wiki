@@ -2,9 +2,7 @@ _[WIP]_
 
 ## Indents
 
-### Braces/Brackets
-
-#### Control Flow
+### Control Flow
 
 For: `if`, `for`, `while`, `do`, `switch`...  place the opening bracket on the same line as the statement, and place any continuation statements (`else`, `else if`, `while` in the case of `do`) on the same line as the closing bracket.
 
@@ -35,7 +33,7 @@ if ( x ) {
 
 See [Control Flow Specifics](#control-flow-specifics) for more information
 
-#### Data Structures
+### Data Structures
 
 For functions, methods, `struct`, `union`, `class` do not use the above bracket format.  Give a new line for each bracket:
 
@@ -71,7 +69,7 @@ void Foo::bar()
 See [Data Structure Specifics](#data-structure-specifics) for more information
 
 
-#### Control Flow Specifics
+### Control Flow Specifics
 
 If you do use braceless, do NOT nest comments or bracketed blocks under them.
 ```C++
@@ -143,7 +141,7 @@ default:
 }
 ```
 
-#### Data Structure Specifics
+### Data Structure Specifics
 
 Give empty bodies their own newlines for each bracket.  For constructor initializers, keep the parent class on the same line as the definition, and any other members on the next line, indented 4 spaces.  If the parent classes are too long put them all on the next line, starting with the colon `:`.  If both declared and defined in the header file, a single line is fine, but don't define implementation in the header!
 
@@ -189,9 +187,9 @@ protected:
 };
 ```
 
-#### Exceptions
+### Exceptions
 
-##### Control Flow
+#### Control Flow
 
 Multi-line if conditionals (_et al._) should have their opening bracket on a new line.
 
@@ -231,13 +229,13 @@ else doSomethingElse();						return;
 											doSomethingElse();
 ```
 
-##### Data Structure
+#### Data Structure
 
 
 
-### Whitespace
+## Whitespace
 
-#### Spaces
+### Spaces
 
 There should be spaces around all of the following without exception:
 
@@ -266,7 +264,7 @@ There should never be spaces around the following:
 
 Consider them "spaceless" in that they don't contribute to padding, nor do they collapse padding (e.g. when against the list of operators that _should_ have padding)
 
-#### Newlines
+### Newlines
 
 Attempt to give a blank new line above the following:
 
@@ -274,4 +272,4 @@ Attempt to give a blank new line above the following:
 - `return` statements
 
 
-#### Alignment
+### Alignment
