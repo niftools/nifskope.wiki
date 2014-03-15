@@ -231,6 +231,7 @@ else doSomethingElse();						return;
 
 #### Data Structure
 
+...
 
 
 ## Whitespace
@@ -250,7 +251,9 @@ There should be spaces around all of the following without exception:
 
 The following should be "spaceless" in that they don't contribute to padding, ***nor do they collapse padding*** (e.g. when against the list of operators that _should_ have padding):
 
-- Logical NOT `!`
+- Logical NOT `!` 
+    -  `if ( !isTrue() )`
+    -  `isFalse = !isTrue();`
 - Bitwise NOT `~`
 - Increment `++`
 - Decrement `--`
@@ -259,21 +262,34 @@ The following should be "spaceless" in that they don't contribute to padding, **
 
 These should collapse all whitespace between the two objects:
 
-- Type cast `()` `foo = (const char *)bar;`
+- Type cast `()` 
+    -  `foo = (const char *)bar;`
     -  NOT `foo = (const char *) bar`
     -  NOT `foo = ( const char * ) bar`
-- Array subscript `[]` `myArray[0];`
-    -  NOT `myArray [ 0 ]`
+- Array subscript `[]`
+    -  `myArray[0];`
+    -  NOT `myArray [ 0 ];`
 - Scope resolution ` :: ` `Foo::Foo()`
 - Element by pointer `->` `myObject->element`
 - Element by reference `.` `myObject.element`
 
 ### Newlines
 
-Attempt to give a blank new line above the following:
+Give a blank new line above the following*:
 
-- `if`, `for`, `do`, `while`, `switch` statements
 - `return` statements
+- `if`, `for`, `do`, `while`, `switch` statements
+- Access spec blocks (`public`, `protected`, `private`, etc.)
+
+Give a blank new line below the following*:
+
+- Last bracket in an `if` or `if/else` block.
+- `for`, `do`, `while`, `switch` blocks.
+
+
+*: Do not pad with a blank line if there is an opening or closing bracket. 
 
 
 ### Alignment
+
+...
