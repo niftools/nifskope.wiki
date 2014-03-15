@@ -248,21 +248,25 @@ There should be spaces around all of the following without exception:
 - Bitwise `&``|``^``<<``>>` (minus Bitwise NOT)
 - Ternary conditional `?` `:`
 
-There should never be spaces around the following:
+The following should be "spaceless" in that they don't contribute to padding, ***nor do they collapse padding*** (e.g. when against the list of operators that _should_ have padding):
 
-- Scope resolution ` :: `
 - Logical NOT `!`
 - Bitwise NOT `~`
 - Increment `++`
 - Decrement `--`
-- Type cast `(type)`
-- Array subscript `a[b]`
 - Dereference `*`_`a`_ _`(object pointed to by a)`_
 - Address-of `&`_`a`_ _`(address of a)`_
-- Element by pointer _`a`_`->`_`b`_ _`(member b of object pointed to by a)`_
-- Element by reference _`a`_`.`_`b`_ _`(member b of object a)`_
 
-Consider them "spaceless" in that they don't contribute to padding, nor do they collapse padding (e.g. when against the list of operators that _should_ have padding)
+These should collapse all whitespace between the two objects:
+
+- Type cast `()` `foo = (const char *)bar;`
+    -  NOT `foo = (const char *) bar`
+    -  NOT `foo = ( const char * ) bar`
+- Array subscript `[]` `myArray[0];`
+    -  NOT `myArray [ 0 ]`
+- Scope resolution ` :: ` `Foo::Foo()`
+- Element by pointer `->` `myObject->element`
+- Element by reference `.` `myObject.element`
 
 ### Newlines
 
