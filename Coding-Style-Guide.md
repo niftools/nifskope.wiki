@@ -1,8 +1,8 @@
-_[WIP]_
+## Indents
 
-### Indents
+### Braces/Brackets
 
-#### Braces/Brackets
+#### Control Flow
 
 For: `if`, `for`, `while`, `do`, `switch`...  place the opening bracket on the same line as the statement, and place any continuation statements (`else`, `else if`, `while` in the case of `do`) on the same line as the closing bracket.
 
@@ -29,8 +29,47 @@ if ( x ) {
 	statement;
 } else
 	statement;
-
 ```
+
+See [Control Flow Specifics](#wiki-Control-Flow-Specifics) for more information
+
+#### Data Structures
+
+For functions, methods, `struct`, `union`, `class` do not use the above bracket format.  Give a new line for each bracket:
+
+```C++
+
+void doFoo()
+{
+	statement;
+}
+
+class Foo
+{
+public:
+	Foo();
+	~Foo();
+
+protected:
+	struct MyStruct
+	{
+		int x;
+		int y;
+	};
+
+private:
+	void bar();
+};
+
+void Foo::bar()
+{
+	statement;
+}
+```
+See [Data Structure Specifics](#wiki-Data-Structure-Specifics) for more information
+
+
+##### Control Flow Specifics
 
 If you do use braceless, do NOT nest comments or bracketed blocks under them.
 ```C++
@@ -79,7 +118,6 @@ if ( x )
 As with `else` and `else if`, for `do` place the `while` statement on the same line as the closing bracket:
 
 ```C++
-// Good
 do {
 	statement;
 } while ( false );
@@ -101,45 +139,57 @@ case 3:
 default:
 	break;
 }
-
 ```
 
-For functions, methods, `struct`, `union`, `class` do not use the above bracket format.  Give a new line for each bracket:
+##### Data Structure Specifics
+
+Give empty bodies their own newlines for each bracket.  For constructor initializers, keep the parent class on the same line as the definition, and any other members on the next line, indented 4 spaces.  If the parent classes are too long put them all on the next line, starting with the colon `:`.  If both declared and defined in the header file, a single line is fine, but don't define implementation in the header!
 
 ```C++
-
-void doFoo()
+// bar.cpp
+Bar::Bar()
 {
-	statement;
 }
 
-class Foo
+Bar::Bar( const QModelIndex& index, SomeObject* someObj ) : Foo( index ), 
+    myObj( someObj ) 
+{
+}
+
+// Or
+Bar::Bar( const QModelIndex& index, SomeObject* someObj )
+    : Foo( index ), myObj( someObj ) 
+{
+}
+
+// bar.h
+class Bar
 {
 public:
-	Foo();
-	~Foo();
+	Bar();
+	// Discouraged
+	Bar( const QModelIndex& index, SomeObject* someObj ) : Foo( index ), myObj( someObj ) {}
+	// Define in .cpp instead
+	Bar( const QModelIndex& index, SomeObject* someObj );
+};
+```
+Access specs should never be indented, everything else should, including Qt macros.
+
+```C++
+class Bar
+{
+	Q_OBJECT
+public:
+	Bar();
 
 protected:
-	struct MyStruct
-	{
-		int x;
-		int y;
-	};
-
-private:
-	void bar();
+	SomeObject* myObj;
 };
-
-void Foo::bar()
-{
-	statement;
-}
-
 ```
 
 #### Exceptions
 
-Multi-line if conditionals should have their opening bracket on a new line.
+Multi-line if conditionals (_et al._) should have their opening bracket on a new line.
 
 ```C++
 // BAD
@@ -156,7 +206,7 @@ if ( !something && somethingElse == 0
 }
 ```
 
-Single-line braceless if statements can be OK in some circumstances (i.e. readability), but _NEVER_ for return statements, and _NEVER_ for if/else chains.
+Single-line braceless if statements can be OK in some circumstances (i.e. readability), but _NEVER_ for return statements, and _NEVER_ for if/else/else if chains
 
 ```C++
 
@@ -166,14 +216,15 @@ if ( kbd[ Qt::Key_Down ] )	doDn();
 if ( kbd[ Qt::Key_Left ] )	doLt();
 if ( kbd[ Qt::Key_Right ] )	doRt();
 
-// NOT OK
-if ( true ) return;
+// NOT OK								// INSTEAD
+if ( true ) return;						if ( true )
+											return;
 
-// NOT OK
-if ( true ) return;
-else doSomethingElse();
-
-
+// NOT OK								// INSTEAD
+if ( true ) return;						if ( true )
+else doSomethingElse();						return;
+										else
+											doSomethingElse();
 ```
 
 ### Whitespace
