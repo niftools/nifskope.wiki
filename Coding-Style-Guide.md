@@ -31,7 +31,7 @@ if ( x ) {
 	statement;
 ```
 
-See [Control Flow Specifics](#wiki-Control-Flow-Specifics) for more information
+See [Control Flow Specifics](#Control-Flow-Specifics) for more information
 
 #### Data Structures
 
@@ -66,7 +66,7 @@ void Foo::bar()
 	statement;
 }
 ```
-See [Data Structure Specifics](#wiki-Data-Structure-Specifics) for more information
+See [Data Structure Specifics](#Data-Structure-Specifics) for more information
 
 
 ##### Control Flow Specifics
