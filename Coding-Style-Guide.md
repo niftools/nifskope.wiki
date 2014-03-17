@@ -30,8 +30,9 @@ if ( x ) {
 } else
 	statement;
 ```
+***To improve readability for heavily nested control flow structures, you can use the alternate indent style for the one or two outermost scopes.***
 
-See [Control Flow Specifics](#control-flow-specifics) for more information
+See [Control Flow Specifics](#control-flow-specifics) for more information. 
 
 ### Data Structures
 
@@ -187,6 +188,29 @@ protected:
 };
 ```
 
+### Comments
+
+For if/else chains, do not put comments for the scope on the same line as the opening bracket.  For single-line if statements, if you need to leave a comment, do so after the semi-colon.
+
+```C++
+// Good									// Bad
+if ( true ) {						//	if ( true ) { // This is true
+	// This is true					//	    statement;
+	statement;						//	} else { // It is not true
+} else {							//	    statement;
+	// It is not true				//	}
+	statement;								
+}										
+
+// OK									// Very bad
+if ( true )							//	if ( true )
+	statement; // This is true		//		// This is true
+else								// 		statement;
+	statement; // It is not true 	//	else
+									//		// It is not true
+									//		statement;
+```
+
 ### Exceptions
 
 #### Control Flow
@@ -249,23 +273,25 @@ There should be spaces around all of the following without exception:
 - Bitwise `&``|``^``<<``>>` (minus Bitwise NOT)
 - Ternary conditional `?` `:`
 
-The following should be "spaceless" in that they don't contribute to padding, ***nor do they collapse padding*** (e.g. when against the list of operators that _should_ have padding):
+The following should be "spaceless" in that they don't contribute to padding, ***nor do they collapse padding*** (i.e. when against the list of operators that _should_ have padding):
 
 - Logical NOT `!` 
     -  `if ( !isTrue() )`
+    -  NOT `if ( ! isTrue() )`
     -  `isFalse = !isTrue();`
+    -  NOT `isFalse = ! isTrue();`
 - Bitwise NOT `~`
 - Increment `++`
 - Decrement `--`
 - Dereference `*`_`a`_ _`(object pointed to by a)`_
 - Address-of `&`_`a`_ _`(address of a)`_
 
-These should collapse all whitespace between the two objects:
+These should collapse all whitespace against adjacent objects:
 
-- Type cast `()` 
+- Type cast (C style) `()` 
     -  `foo = (const char *)bar;`
-    -  NOT `foo = (const char *) bar`
     -  NOT `foo = ( const char * ) bar`
+    -  ***Note:*** The complete lack of padding helps it to be more immediately identified as a cast.
 - Array subscript `[]`
     -  `myArray[0];`
     -  NOT `myArray [ 0 ];`
@@ -275,19 +301,19 @@ These should collapse all whitespace between the two objects:
 
 ### Newlines
 
-Give a blank new line above the following*:
+Generally, give a blank new line above the following*:
 
 - `return` statements
 - `if`, `for`, `do`, `while`, `switch` statements
 - Access spec blocks (`public`, `protected`, `private`, etc.)
 
-Give a blank new line below the following*:
+Generally, give a blank new line below the following*:
 
 - Last bracket in an `if` or `if/else` block.
 - `for`, `do`, `while`, `switch` blocks.
 
 
-*: Do not pad with a blank line if there is an opening or closing bracket. 
+*: Do not pad with a blank line if there is an opening or closing bracket. Though generally give a final `return` statment in a scope a newline above it 
 
 
 ### Alignment
