@@ -30,7 +30,8 @@ if ( x ) {
 } else
 	statement;
 ```
-***To improve readability for heavily nested control flow structures, you can use the alternate indent style for the one or two outermost scopes.***
+***To improve readability for heavily nested control flow structures, you can use the alternate indent style for the one or two outermost scopes.***  
+<sup>_But note that heavy nesting is a possible sign you need to restructure the code_</sup>
 
 See [Control Flow Specifics](#control-flow-specifics) for more information. 
 
