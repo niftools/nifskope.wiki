@@ -40,7 +40,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
     -Arch        (Default: "x86") (Other: "amd64")
     -Release     (Default: "debug-and-release") (Other: "release")
 ```
-   - If using MSVC2010, pass in `-MSVC 2010`
+   - If using MSVC2012, pass in `-MSVC 2012`
    - If building for 64-bit, pass in `-Arch amd64`
    - To change number of jobs for CPU, pass in e.g. `-NumJobs 8` (or your # of CPU cores)
 
