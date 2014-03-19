@@ -6,7 +6,7 @@
 
 This will guide you through using a PowerShell script to automatically download and compile Qt statically for you. There will be one script for MinGW and one for MSVC.  
 
-The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\mingw48_32` or `.\5.2.1\win32-msvc2012`)  
+The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\mingw48_32` or `.\5.2.1\win32-msvc2013`)  
 
 #### Prerequisites
 
@@ -27,7 +27,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 ##### For MSVC
 
 - [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/687927546f0171cdcff243df3b2372ac7a4d0457/MSVC-build-qt-static.ps1) (PowerShell script)
-- MSVC 2012 or MSVC 2010  
+- MSVC 2013 or MSVC 2012 or MSVC 2010  
 - `OPTIONAL` Script arguments
 ```
     -QtSrcUrl    (Default: "http://download.qt-project.org/official_releases/qt/5.2/5.2.1/single/qt-everywhere-opensource-src-5.2.1.7z")
@@ -36,7 +36,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
     -QtStaticDir (Default: "$QtRoot\Static")
     -QtToolsDir  (Default: "$QtRoot\Tools")
     -NumJobs     (Default: 12)
-    -MSVC        (Default: 2012) (Other: 2010)
+    -MSVC        (Default: 2013) (Other: 2012, 2010)
     -Arch        (Default: "x86") (Other: "amd64")
     -Release     (Default: "debug-and-release") (Other: "release")
 ```
