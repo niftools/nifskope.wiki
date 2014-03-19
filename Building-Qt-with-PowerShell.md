@@ -26,7 +26,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 
 ##### For MSVC
 
-- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/687927546f0171cdcff243df3b2372ac7a4d0457/MSVC-build-qt-static.ps1) (PowerShell script)
+- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/eac663278140fc9b6b433b2c9d8d1c1e49600158/MSVC-build-qt-static.ps1) (PowerShell script)
 - MSVC 2013 or MSVC 2012 or MSVC 2010  
 - `OPTIONAL` Script arguments
 ```
@@ -76,6 +76,7 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
     - Patch `CONFIG += static` into the platform's qmake.conf  
     - Patch the .prl files to point to the install directory  
     - Create a qt.conf file in QTDIR\bin which defines the install location  
+    - Copy the .pdb files to the install dir if using a debug-and-release or debug configuration. It doesn't do this for whatever reason.  
 
 After it builds you can add the version manually inside Qt Creator at Tools > Build & Run > Qt Versions
 
