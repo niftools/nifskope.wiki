@@ -9,7 +9,7 @@
 ### Preparing Your Build Environment
 
 1. Install Qt 5.4.  
-&nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: This guide assumes you install Qt at `C:\Qt\5.4` such that `\bin`, `\lib`, etc. are directly under this path_</sup>
+&nbsp;&nbsp;&nbsp;&nbsp;<sup>_Note: This guide assumes you install Qt at `C:\Qt\5.4\msvc2013_opengl` such that `\bin`, `\lib`, etc. are directly under this path_</sup>
 2. Install Qt Visual Studio Add-in.
 3. In Visual Studio, create a new, empty project in your Nifskope folder.
 4. Open NifSkope.pro. (See: [Regenerating Your Project Files](#regenerating-your-project-files))
