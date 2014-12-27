@@ -1,3 +1,6 @@
+**NOTE: This guide is heavily outdated and is pre- Qt 5.x port and thus should not be followed. The guide will be rewritten for 5.x.**
+
+
 ### Preface
 
 This is heavily WIP.  Given the disrepair that Qt 4.x has been left in after its deprecation, the process is rather complicated for MinGW. There are likely older versions of Qt Creator and bundles of precompiled MinGW libraries floating out there, but I really can't search them all down, nor can I test them without risk of breaking my own install.
