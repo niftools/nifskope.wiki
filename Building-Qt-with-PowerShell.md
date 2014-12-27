@@ -4,7 +4,7 @@
 
 This will guide you through using a PowerShell script to automatically download and compile Qt statically for you. There will be one script for MinGW and one for MSVC.  
 
-The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\mingw48_32` or `.\5.2.1\win32-msvc2013`)  
+The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.3.2\mingw48_32` or `.\5.3.2\win32-msvc2013`)  
 
 #### Prerequisites
 
@@ -24,21 +24,20 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 
 ##### For MSVC
 
-- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/eac663278140fc9b6b433b2c9d8d1c1e49600158/MSVC-build-qt-static.ps1) (PowerShell script)
-- MSVC 2013 or MSVC 2012 or MSVC 2010  
+- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/be94db3329a98d26405058778f971719b6cdbfd0/MSVC-build-qt-static.ps1) (PowerShell script)
+- MSVC 2013 only (2012 and 2010 support have been deprecated)
 - `OPTIONAL` Script arguments
 ```
-    -QtSrcUrl    (Default: "http://download.qt-project.org/official_releases/qt/5.2/5.2.1/single/qt-everywhere-opensource-src-5.2.1.7z")
-    -QtVersion   (Default: "5.2.1")
+    -QtSrcUrl    (Default: "http://download.qt-project.org/official_releases/qt/5.3/5.3.2/single/qt-everywhere-opensource-src-5.3.2.7z")
+    -QtVersion   (Default: "5.3.2")
     -QtRoot      (Default: "C:\Qt")
     -QtStaticDir (Default: "$QtRoot\Static")
     -QtToolsDir  (Default: "$QtRoot\Tools")
     -NumJobs     (Default: 12)
-    -MSVC        (Default: 2013) (Other: 2012, 2010)
+    -MSVC        (Default: 2013)
     -Arch        (Default: "x86") (Other: "amd64")
     -Release     (Default: "debug-and-release") (Other: "release")
 ```
-   - If using MSVC2012, pass in `-MSVC 2012`
    - If building for 64-bit, pass in `-Arch amd64`
    - To change number of jobs for CPU, pass in e.g. `-NumJobs 8` (or your # of CPU cores)
 
@@ -56,9 +55,9 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.2.1\m
 #### Building Qt
 
 - Run the script.
-    - You do not need to pass in any arguments if using VS2012.
+    - You do not need to pass in any arguments if using VS2013.
     - See: [Setting up PowerShell](#wiki-Setting-up-PowerShell)
-- It will download the source package (5.2.1).  
+- It will download the source package (5.3.2).  
 - It will extract the source package to `C:\Qt\src`.
 - For MSVC, it will import your environment using the VS Command Prompt BAT file.  For MinGW it will find your install of MinGW and modify the environment paths.  
 - It will configure Qt, for example:  
