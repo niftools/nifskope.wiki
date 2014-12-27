@@ -21,11 +21,11 @@
 There are a few ways to define QTDIR.
 
 #### Editing .user Files
-You can add QTDIR to your NifSkope.vcxproj.user file. Open it up as text, and add `<QTDIR>C:\Qt\5.4</QTDIR>` directly inside each <PropertyGroup />. Replace the path with your Qt path.  
+You can add QTDIR to your NifSkope.vcxproj.user file. Open it up as text, and add `<QTDIR>C:\Qt\5.4\msvc2013_opengl</QTDIR>` directly inside each <PropertyGroup />. Replace the path with your Qt path.  
 ```xml
 ...
     <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-        <QTDIR>C:\Qt\5.4</QTDIR>
+        <QTDIR>C:\Qt\5.4\msvc2013_opengl</QTDIR>
         <LocalDebuggerEnvironment>PATH=$(QTDIR)\bin%3b$(PATH)</LocalDebuggerEnvironment>
     </PropertyGroup>
 ...
@@ -47,7 +47,7 @@ You can also add a [user or system environment variable](http://www.microsoft.co
 
 #### Moc'ing ... "The system cannot find the path specified."
 
-QTDIR is probably not defined.  You can tell if this is already defined by going to the Nifskope project in Visual Studio, `Right Click > Properties`.  Under `C/C++ > Command Line` you can see the entire output for the build.  You should see the full path to Qt includes several times (e.g C:\Qt\4.8.3\...), and if you only see `"\include\QtCore"`, QTDIR is not defined.  ([Fig. 1][1])
+QTDIR is probably not defined.  You can tell if this is already defined by going to the Nifskope project in Visual Studio, `Right Click > Properties`.  Under `C/C++ > Command Line` you can see the entire output for the build.  You should see the full path to Qt includes several times (e.g C:\Qt\5.4\msvc2013_opengl\...), and if you only see `"\include\QtCore"`, QTDIR is not defined.  ([Fig. 1][1])
 
 
 [VCXPROJ.USER]: https://gist.github.com/jonwd7/8995239
