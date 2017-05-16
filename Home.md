@@ -2,7 +2,7 @@ NIF is a popular file format used by 3D games such as Morrowind, Oblivion, Skyri
 
 ### Download
 
-You can download the latest official release from [Sourceforge](https://sourceforge.net/projects/niftools/files/nifskope/).
+You can download the latest official release [here at GitHub](https://github.com/niftools/nifskope/releases).
 
 ### Discussion & Help
 
