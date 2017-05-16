@@ -7,19 +7,19 @@ _[WIP]_
 For: `if`, `for`, `while`, `do`, `switch`...  place the opening bracket on the same line as the statement, and place any continuation statements (`else`, `else if`, `while` in the case of `do`) on the same line as the closing bracket.
 
 ```C++
-// Prefer							//	// NOT
-if ( x ) {							//	if ( x )
-	statement;						//	{
-} else if ( x ) {					//		statement;
-	statement;						//	}
-} else {							//	else if ( x )
-	statement;						//	{
-}									//		statement;
-									//	}
-// Avoid 							//	else
-if ( x )							//	{
-	statement;						//		statement;
-else if ( x )						//	}
+// Prefer			//	// NOT
+if ( x ) {			//	if ( x )
+	statement;		//	{
+} else if ( x ) {		//		statement;
+	statement;		//	}
+} else {			//	else if ( x )
+	statement;		//	{
+}				//		statement;
+				//	}
+// Avoid 			//	else
+if ( x )			//	{
+	statement;		//		statement;
+else if ( x )			//	}
 	statement;
 else
 	statement;
@@ -194,22 +194,22 @@ protected:
 For if/else chains, do not put comments for the scope on the same line as the opening bracket.  For single-line if statements, if you need to leave a comment, do so after the semi-colon.
 
 ```C++
-// Good									// Bad
-if ( true ) {						//	if ( true ) { // This is true
-	// This is true					//	    statement;
-	statement;						//	} else { // It is not true
-} else {							//	    statement;
-	// It is not true				//	}
+// Good					// Bad
+if ( true ) {				//	if ( true ) { // This is true
+	// This is true			//	    statement;
+	statement;			//	} else { // It is not true
+} else {				//	    statement;
+	// It is not true		//	}
 	statement;								
 }										
 
-// OK									// Very bad
-if ( true )							//	if ( true )
-	statement; // This is true		//		// This is true
-else								// 		statement;
+// OK					// Very bad
+if ( true )				//	if ( true )
+	statement; // This is true	//		// This is true
+else					// 		statement;
 	statement; // It is not true 	//	else
-									//		// It is not true
-									//		statement;
+					//		// It is not true
+					//		statement;
 ```
 
 ### Exceptions
@@ -243,15 +243,15 @@ if ( kbd[ Qt::Key_Down ] )	doDn();
 if ( kbd[ Qt::Key_Left ] )	doLt();
 if ( kbd[ Qt::Key_Right ] )	doRt();
 
-// NOT OK								// INSTEAD
-if ( true ) return;						if ( true )
-											return;
+// NOT OK			// INSTEAD
+if ( true ) return;		if ( true )
+					return;
 
-// NOT OK								// INSTEAD
-if ( true ) return;						if ( true )
-else doSomethingElse();						return;
-										else
-											doSomethingElse();
+// NOT OK			// INSTEAD
+if ( true ) return;		if ( true )
+else doSomethingElse();			return;
+				else
+					doSomethingElse();
 ```
 
 #### Data Structure
