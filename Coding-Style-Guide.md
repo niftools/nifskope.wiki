@@ -2,6 +2,8 @@ _[WIP]_
 
 ## Indents
 
+All indentation in `cpp` and `h` files should be tabs-only with a few exceptions.  Spaces can be used for alignment inside of block comments,  consecutive assignments, multi-line initialization lists,  multi-line argument lists.  
+
 ### Control Flow
 
 For: `if`, `for`, `while`, `do`, `switch`...  place the opening bracket on the same line as the statement, and place any continuation statements (`else`, `else if`, `while` in the case of `do`) on the same line as the closing bracket.
@@ -266,13 +268,19 @@ else doSomethingElse();			return;
 There should be spaces around all of the following without exception:
 
 - Assignment `=`
-- Arithmetic `+``-``*``/``%`
-- Compound assignment `+=``-=``*=``/=``%=``>>=``<<=``&=``^=``|=`
-- Comparison `==``!=``>``<``>=``<=`
+- Arithmetic `+` `-` `*` `/` `%`
+- Compound assignment `+=` `-=` `*=` `/=` `%=` `>>=` `<<=` `&=` `^=` `|=`
+- Comparison `==` `!=` `>` `<` `>=` `<=`
 - Logical OR `||`
 - Logical AND `&&`
-- Bitwise `&``|``^``<<``>>` (minus Bitwise NOT)
+- Bitwise `&` `|` `^` `<<` `>>` (minus Bitwise NOT)
 - Ternary conditional `?` `:`
+
+Grouping parentheses `()` should generally have **no inner padding**, **outermost group padding** and collapsing of adjacent grouping operators: 
+
+- Good: `if ( ((A || B) && C) || D )`
+- Bad: `if ( ( ( A || B ) && C ) || D )`
+- Very Bad: `if (( (A || B ) && C )||D)`
 
 The following should be "spaceless" in that they don't contribute to padding, ***nor do they collapse padding*** (i.e. when against the list of operators that _should_ have padding):
 
