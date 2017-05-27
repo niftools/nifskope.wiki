@@ -6,13 +6,13 @@ You can download the latest official release [here at GitHub](https://github.com
 
 ### Discussion & Help
 
-Visit our forum at [NifTools.org](http://niftools.sourceforge.net/forum). To receive support for NifSkope please use the [NifSkope Help subforum](http://niftools.sourceforge.net/forum/viewforum.php?f=24).
+Visit our forum at [NifTools.org](https://forum.niftools.org/). To receive support for NifSkope please use the [NifSkope Help subforum](https://forum.niftools.org/24-nifskope/).
 
 ### Contribute
 
 You can fork the latest source from [GitHub](https://github.com/niftools/nifskope). See [Fork A Repo](https://help.github.com/articles/fork-a-repo) on how to send your contributions upstream.
 
-Anyone can [report issues at GitHub](https://github.com/niftools/nifskope/issues) or in the [Bug Reports forum](http://niftools.sourceforge.net/forum/viewforum.php?f=24) at NifTools.org.
+Anyone can [report issues at GitHub](https://github.com/niftools/nifskope/issues) or in the [Bug Reports forum](https://forum.niftools.org/24-nifskope/) at NifTools.org.
 
 ### Changelog
 
