@@ -2,39 +2,29 @@
 
 #### Preface
 
-This will guide you through using a PowerShell script to automatically download and compile Qt statically for you. There will be one script for MinGW and one for MSVC.  
+This will guide you through using a PowerShell script to automatically download and compile Qt statically for you.
 
-The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.3.2\mingw48_32` or `.\5.3.2\win32-msvc2013`)  
+The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `C:\Qt\Static\5.8.0\msvc2017_64`)  
 
 #### Prerequisites
 
 - PowerShell 3.0+ ([3.0](http://www.microsoft.com/en-us/download/details.aspx?id=34595), [4.0](http://www.microsoft.com/en-us/download/details.aspx?id=40855))  
 - [7Zip](http://www.7-zip.org/)  
 
-<!---  
- [PowerShell Community Extensions](https://pscx.codeplex.com/releases)  
--->  
 
-##### For MinGW
+##### MSVC
 
-- MinGW-build-Qt-Static.ps1 (PowerShell script) _[Link forthcoming]_  
-- MinGW installed to QTDIR\Tools\mingw*  
-    - You can use MinGW-Builds-Install.exe to install any version you want to this path  
-    - You can also install the latest version supported by the Qt Online Installer (Maintenance Tool.exe)  
-
-##### For MSVC
-
-- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/be94db3329a98d26405058778f971719b6cdbfd0/MSVC-build-qt-static.ps1) (PowerShell script)
-- MSVC 2013 only (2012 and 2010 support have been deprecated)
+- [MSVC-build-Qt-Static.ps1](https://gist.githubusercontent.com/jonwd7/9124181/raw/4f7b47754e19d4b03d1cd61a5b121d1880dc02c3/MSVC-build-qt-static.ps1) (PowerShell script)
+- MSVC 2015 or 2017 only
 - `OPTIONAL` Script arguments
 ```
-    -QtSrcUrl    (Default: "http://download.qt-project.org/official_releases/qt/5.3/5.3.2/single/qt-everywhere-opensource-src-5.3.2.7z")
-    -QtVersion   (Default: "5.3.2")
+    -QtSrcUrl    (Default: "http://download.qt.io/official_releases/qt/5.8/5.8.0/single/qt-everywhere-opensource-src-5.8.0.7z")
+    -QtVersion   (Default: "5.8.0")
     -QtRoot      (Default: "C:\Qt")
     -QtStaticDir (Default: "$QtRoot\Static")
     -QtToolsDir  (Default: "$QtRoot\Tools")
     -NumJobs     (Default: 12)
-    -MSVC        (Default: 2013)
+    -MSVC        (Default: 2017)
     -Arch        (Default: "x86") (Other: "amd64")
     -Release     (Default: "debug-and-release") (Other: "release")
 ```
@@ -55,13 +45,13 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.3.2\m
 #### Building Qt
 
 - Run the script.
-    - You do not need to pass in any arguments if using VS2013.
     - See: [Setting up PowerShell](#wiki-Setting-up-PowerShell)
-- It will download the source package (5.3.2).  
+- It will download the source package.  
 - It will extract the source package to `C:\Qt\src`.
-- For MSVC, it will import your environment using the VS Command Prompt BAT file.  For MinGW it will find your install of MinGW and modify the environment paths.  
+- For MSVC, it will import your environment using the VS Command Prompt BAT file.  Note: For VS 2017 they no longer create the necessary environment variables. If you do not have the file at `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvarsall.bat` you will need to adjust the path in the file.
 - It will configure Qt, for example:  
-     ``` cmd /c "configure.bat -static -debug-and-release -platform win32-g++ -prefix $QtDir `
+     ``` 
+        cmd /c "configure.bat -static -debug-and-release -platform win32-msvc -prefix $QtDir `
         -qt-zlib -qt-pcre -qt-libpng -qt-libjpeg -qt-freetype -opengl desktop -qt-sql-sqlite -no-openssl `
         -opensource -confirm-license `
         -make libs -nomake tools -nomake examples -nomake tests"
@@ -77,16 +67,6 @@ The install will default to `C:\Qt\Static\{VERSION}\{PLATFORM}` (e.g. `.\5.3.2\m
 
 After it builds you can add the version manually inside Qt Creator at Tools > Build & Run > Qt Versions
 
-
-[Ignore Cleaning for now]
-#### Cleaning Qt Build Directory
-
-~~If you are finished with compiling Qt or are building multiple versions, you can:~~
-
-~~A) Delete the folder located under `C:\Qt\src` and leave the .7z archive alone.~~  
-~~B) Alternatively, run `jom clean` or `mingw32-make clean` but these appear ***very unreliable*** and can actually destroy the integrity of the build folder.  They also don't appear to do a good job of actually cleaning up.~~  
-
-~~With that said, option A is recommended. If you leave the .7z archive in the Qt src directory, the script will immediately extract it and will not try to download it again.~~
 
 ----
 See also: http://qt-project.org/wiki/How-to-build-a-static-Qt-for-Windows-MinGW
