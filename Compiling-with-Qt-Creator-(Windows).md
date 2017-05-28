@@ -39,7 +39,7 @@ If you want to compile much faster with MinGW, you need to add `-j` to the **Mak
 
 ### Compiling
 
-To assure your Makefile is up-to-date, right-click in the Projects pane on NifSkope (or use the Build menu), and select "Run qmake".  Then select Build and wait for it to compile.  If you receive any third-party library errors, you have not run `git submodule update`. 
+To assure your Makefile is up-to-date, right-click in the Projects pane on NifSkope (or use the Build menu), and select **Run qmake**.  Then select **Build** and wait for it to compile.  If you receive any third-party library errors, you have not run `git submodule update`. 
 
 ### Optional make targets
 
