@@ -16,22 +16,20 @@ Anyone can [report issues at GitHub](https://github.com/niftools/nifskope/issues
 
 ### Changelog
 
-* [Commit Log](https://github.com/niftools/nifskope/commits/develop)
-* [Changelog (Legacy)](Changelog-(Legacy))
+- [Commit Log](https://github.com/niftools/nifskope/commits/develop)
+- [Changelog (Legacy)](Changelog-(Legacy))
 
 ### Roadmap
 
-* [Roadmap](Roadmap)
+- [Roadmap](Roadmap)
 
 ### Development
 
-##### <u>**Compiling NifSkope**</u>
+##### <u>Compiling NifSkope</u>
 
+- [Compiling with Qt Creator (Windows)](Compiling-with-Qt-Creator-(Windows))
 
-##### <u>**Building Qt Statically**</u>
+##### <u>Building Qt Statically</u>
 
-* [Building Qt with PowerShell](Building-Qt-with-PowerShell)  
+- [Building Qt with PowerShell](Building-Qt-with-PowerShell)  
 
-<!---
-* See also: http://qt-project.org/wiki/How-to-build-a-static-Qt-for-Windows-MinGW
--->
