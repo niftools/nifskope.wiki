@@ -28,7 +28,7 @@ This guide assumes that you have cloned from `git@github.com:niftools/nifskope.g
 In Qt Creator, open `NifSkope.pro` in the project root. It should ask you to select the build kits for the project. Select at minimum **Desktop Qt 5.9.0 MinGW 32bit**. It will look something like this:
 
 ![](https://i.imgur.com/QbTyb4s.png)  
-<sup>**Note:** By default Qt Creator will "shadow build", meaning to build outside of the project directory.  You need to **allow it to do this**, but you can change the path that it chooses.  For example, my NifSkope project is in `Documents\GitHub\nifskope` and by default it will want to build in `Documents\GitHub\build-NifSkope-Desktop_Qt_5_9_0_MinGW_32bit-Release`.  I do not want the builds in my GitHub folder, so I have changed this to `Documents\Qt\build-NifSkope-Desktop_Qt_5_9_0_MinGW_32bit-Release` in the image above. It will create this folder for you if it does not exist.  You will have to **change the path twice**, once for **Release** configuration and once for **Debug** configuration.</sup>
+<sup>**Note:** By default Qt Creator will "shadow build", meaning to build outside of the project directory.  You need to **allow it to do this**, but you can change the path that it chooses.  For example, my NifSkope project is in `Documents\GitHub\nifskope` and by default it will want to build in `Documents\GitHub\`.  I do not want the builds in my GitHub folder, so I have changed this to `Documents\Qt\` in the image above. It will create this folder for you if it does not exist.  You will have to **change the path twice**, once for **Release** configuration and once for **Debug** configuration.</sup>
 
 #### Multithreaded compiling with MinGW
 
