@@ -1,12 +1,12 @@
+## Requirements
+
+To compile NifSkope you will need gl.h and glu.h from any number of packages. It is recommended you install the following:
+
+`sudo apt install mesa-common-dev libglu1-mesa-dev freeglut3-dev`
+
 ## Installing Qt
 
 To install you simply need the [Qt Online Installer](https://www.qt.io/download-open-source/).
-
-### Requirements
-
-You will need gl.h and glu.h from any number of packages. It is recommended you install the following:
-
-`sudo apt install mesa-common-dev libglu1-mesa-dev freeglut3-dev`
 
 ### Configuration
 
