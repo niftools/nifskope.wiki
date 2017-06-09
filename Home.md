@@ -28,6 +28,7 @@ Anyone can [report issues at GitHub](https://github.com/niftools/nifskope/issues
 ##### <u>Compiling NifSkope</u>
 
 - [Compiling with Qt Creator (Windows)](Compiling-with-Qt-Creator-(Windows))
+- [Compiling with Qt Creator (Ubuntu)](Compiling-with-Qt-Creator-(Ubuntu))
 
 ##### <u>Building Qt Statically</u>
 
