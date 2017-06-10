@@ -29,6 +29,7 @@ Anyone can [report issues at GitHub](https://github.com/niftools/nifskope/issues
 
 - [Compiling with Qt Creator (Windows)](Compiling-with-Qt-Creator-(Windows))
 - [Compiling with Qt Creator (Ubuntu)](Compiling-with-Qt-Creator-(Ubuntu))
+- [Compiling with Qt Creator (macOS)](Compiling-with-Qt-Creator-(macOS))
 
 ##### <u>Building Qt Statically</u>
 
