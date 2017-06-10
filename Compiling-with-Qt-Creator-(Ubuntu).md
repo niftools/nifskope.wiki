@@ -63,17 +63,9 @@ To install Doxygen and Graphviz: `sudo apt-get install doxygen graphviz`
 The build process defined by `NifSkope.pro` is set up to copy everything needed for a release to the build directory. This includes (non-comprehensive):
 
 ```
-imageformats/ (Qt Plugins)
-platforms/    (Qt Plugins)
 shaders/      (OpenGL shaders)
 kfm.xml*
 nif.xml*
-Qt5core.dll
-Qt5gui.dll
-Qt5network.dll
-Qt5opengl.dll
-Qt5widgets.dll
-Qt5xml.dll
 style.qss*
 ```
 <sup>*: As of this writing these files do not copy to the build dir for developmental reasons. You can uncomment `copyFiles( $$XML $$QSS )` in NifSkope.pro to make them copy on build.</sup>
