@@ -2,7 +2,7 @@
 
 To compile NifSkope you will need gl.h and glu.h from any number of packages. It is recommended you install the following:
 
-`sudo apt install mesa-common-dev libglu1-mesa-dev freeglut3-dev`
+`sudo apt-get install mesa-common-dev libglu1-mesa-dev freeglut3-dev`
 
 ## Installing Qt
 
@@ -50,11 +50,13 @@ make docs
 
 #### `doxygen`
 
-This builds the API documentation for NifSkope.  Doxygen is required as well as 7zip or unzip.  From the Makefile directory run:
+This builds the API documentation for NifSkope.  Doxygen is required as well as unzip. You may optionally install graphviz if you want diagram support.  From the Makefile directory run:
 
 ```
 make doxygen
 ```
+
+To install Doxygen and Graphviz: `sudo apt-get install doxygen graphviz`
 
 ## Packaging NifSkope
 
