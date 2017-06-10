@@ -14,7 +14,7 @@ After downloading the Qt Online Installer you will need to make it executable, e
 
 ![](https://i.imgur.com/tP0cAmP.png)
 
-You do not need any of the extras or the Android/ARM compilers.
+You do not need any of the extras or the Android/ARM binaries.
 
 ## Downloading NifSkope
 
